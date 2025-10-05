@@ -63,4 +63,3 @@ EOF
 systemctl restart cron
 echo "Mongo backup cron job configured for bucket s3://$bucket_name"
 
-
