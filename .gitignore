@@ -4,6 +4,12 @@
 
 # Local .terraform directories
 **/.terraform/*
+**/.terraform/
+
+# Terraform lock files
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.*
 
 # Terraform state files
 *.tfstate
